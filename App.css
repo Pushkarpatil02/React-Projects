@@ -1,0 +1,28 @@
+.parent{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card{
+    height: 150px;
+    width: 200px;
+    background-color: crimson;
+    text-align: center;
+    color: white;
+}
+.card a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.card1{
+    height: 200px;
+    width: 260px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
